@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Remove .php from URLs (optional)
+    # RewriteRule ^([a-zA-Z0-9_-]+)$ $1.php [L]
+    
+    # Prevent direct access to config and functions files
+    RewriteRule ^config\.php$ - [F]
+    RewriteRule ^functions\.php$ - [F]
+</IfModule>
